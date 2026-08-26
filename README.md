@@ -27,4 +27,3 @@ The experiment wording, sequence, model names, prompts, and sample results are k
 11. AI-Based Content Generation System For Text, Image And Multimedia Applications
 12. Deployment And Evaluation Of A Generative AI Application Using Cloud-Based APIs And AI Frameworks
 
-> Source: CS4V48 GenAI & LLM Laboratory Manual 2.pdf
