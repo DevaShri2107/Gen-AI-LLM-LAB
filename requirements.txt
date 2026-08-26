@@ -1,0 +1,14 @@
+transformers
+torch
+sentence-transformers
+faiss-cpu
+diffusers
+accelerate
+datasets
+scikit-learn
+Pillow
+requests
+gTTS
+gradio
+evaluate
+rouge_score

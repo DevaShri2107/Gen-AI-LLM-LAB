@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+results/
+fine_tuned_distilbert_imdb/
+generated_city.png
+content_image.png
+content_audio.mp3
+.gradio/
